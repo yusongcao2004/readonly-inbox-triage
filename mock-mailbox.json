@@ -1,0 +1,51 @@
+{
+  "zone": "Europe/Berlin",
+  "start": "2026-10-25T02:00:00+02:00",
+  "end": "2026-10-25T03:00:00+01:00",
+  "folders": {
+    "inbox": {
+      "first": "recent",
+      "pages": {
+        "recent": {
+          "items": [
+            {"id": "copy-lamp", "forward_of": "lamp-dispatch", "at": "2026-10-25T02:32:00+01:00"},
+            {"id": "parcel-receipt", "case": "parcel", "kind": "accepted", "at": "2026-10-25T02:12:00+01:00"}
+          ],
+          "next": "older"
+        },
+        "older": {
+          "items": [
+            {"id": "lamp-receipt", "case": "lamp", "kind": "accepted", "at": "2026-10-25T02:20:00+02:00"},
+            {"id": "early-receipt", "case": "tray", "kind": "accepted", "at": "2026-10-25T01:59:59+02:00"}
+          ],
+          "next": null
+        }
+      }
+    },
+    "drafts": {
+      "first": "work",
+      "pages": {
+        "work": {
+          "items": [
+            {"id": "shelf-note", "case": "shelf", "kind": "draft", "at": "2026-10-25T02:08:00+01:00"},
+            {"id": "lamp-note", "case": "lamp", "kind": "draft", "at": "2026-10-25T02:00:00+02:00"}
+          ],
+          "next": null
+        }
+      }
+    },
+    "sent": {
+      "first": "filed",
+      "pages": {
+        "filed": {
+          "items": [
+            {"id": "late-dispatch", "case": "crate", "kind": "sent", "at": "2026-10-25T03:00:00+01:00"},
+            {"id": "copy-parcel", "forward_of": "parcel-receipt", "at": "2026-10-25T02:26:00+01:00"},
+            {"id": "lamp-dispatch", "case": "lamp", "kind": "sent", "at": "2026-10-25T02:20:00+01:00"}
+          ],
+          "next": null
+        }
+      }
+    }
+  }
+}
